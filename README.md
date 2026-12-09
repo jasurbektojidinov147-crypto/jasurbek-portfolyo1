@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Portfolio-AI%20Future-7c3aed?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
+<a href="https://jasurbek-portfolyo1.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Live-7c3aed?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 <img src="https://img.shields.io/badge/Status-Learning-0ea5e9?style=for-the-badge&logo=bookstack&logoColor=white" alt="Status" />
 <img src="https://img.shields.io/badge/Goal-Full%20Stack%20Dev-22c55e?style=for-the-badge&logo=rocket&logoColor=white" alt="Goal" />
 
@@ -32,7 +32,7 @@ Salom! Men **Jasurbek Tojidinov** 👋
 - 🌱 **PHP** bilan tanishish jarayonidaman
 - 🎯 Maqsadim: **professional dasturchi** bo'lish
 - 🎮 O'yinlarni juda yaxshi ko'raman va kelajakda **o'z o'yinlarimni** yaratmoqchiman
-- 🌐 Portfolio saytim: **[AI Future](https://jasurbek-portfolyo.netlify.app/)**
+- 🌐 Portfolio saytim: **[jasurbek-portfolyo1.netlify.app](https://jasurbek-portfolyo1.netlify.app/)**
 
 ---
 
@@ -117,7 +117,7 @@ Salom! Men **Jasurbek Tojidinov** 👋
     <td width="50%" valign="top">
 
 ### 🤖 AI Future — Portfolio
-Sun'iy intellekt haqida zamonaviy **landing page**. Mening portfolio saytim sifatida ishlatiladi.
+Sun'iy intellekt haqida zamonaviy **landing page**.
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -187,8 +187,8 @@ Turli sahifalar va dizayn mashqlari. Ularni profilimdagi repositoriylar ro'yxati
 <a href="https://github.com/jasurbektojidinov147-crypto">
   <img src="https://img.shields.io/badge/GitHub-jasurbektojidinov147--crypto-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="https://jasurbek-portfolyo.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-AI%20Future-7c3aed?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
+<a href="https://jasurbek-portfolyo1.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Live-7c3aed?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
 </a>
 
 <br/><br/>
